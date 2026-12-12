@@ -1,1 +1,1 @@
-Ah shit, here we go again
+John 8:43-45
